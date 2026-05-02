@@ -40,6 +40,3 @@
 6. ติดตั้ง package  โดยกดตรง Terminal เเล้วใส่คำสั่ง `npm install` 
 7. รันโปรเจกต์ด้วยคำสั่ง `node app.js` เช็คตรง Terminal ต้องขึ้น  Server is running on port 3000 แสดงว่าใช้งานได้
 8. เข้าเบาเซอร์ที่ใช้จากนั้นก็อปลิ้งนี้เพื่อเข้าใช้ `http://localhost:3000`
-
-## ผู้จัดทำ
-งานปฏิบัติการวิชา Web Development
